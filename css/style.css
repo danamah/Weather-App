@@ -1,0 +1,195 @@
+:root{
+    --main-color:#9D92E3;
+    --sec-color:#171B60;
+}
+body{
+    background-image: url("../images/sun-shining-dark-clouds-green-field.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
+/* & nav */
+nav{
+    background-color: #9d92e373;
+}
+nav.navbar .navbar-brand p {
+    color: #e4e4e4;
+} 
+nav img{
+    width: 45px;
+}
+nav .navbar-nav li{
+    margin-right: 18px;
+}
+nav .navbar-nav li a.active{
+    font-weight: 500;
+    color: #171B60 !important;
+    border-bottom: 2px solid var(--sec-color);
+    padding-bottom: 10px;
+}
+nav .navbar-nav li a{
+    color: white;
+}
+/* & landing */
+.landing{
+    height: calc(100vh - 400px);
+}
+.landing .search-bar{
+    position: relative;
+}
+.landing .search-bar input{
+    background-color: var(--sec-color);
+    color: white;
+    border-color: transparent;
+}
+.landing .search-bar input::placeholder{
+    color: #cac9c9;
+    padding-left: 5px;
+}
+.landing .search-bar input:focus{
+    box-shadow: none;
+    border-color: transparent;
+}
+.landing .search-bar button{
+    position: absolute;
+    right: 2px;
+    width: 100px;
+}
+/* & weather cards */
+.weather-cards {
+   margin-bottom: 80px;
+}
+
+.weather-cards .row{
+    width: 100%;
+}
+.weather-cards .row .card-info:first-child{
+    background-color: #15141892;
+    overflow: hidden;
+    border-bottom-left-radius: 12px;
+    border-top-left-radius: 12px;
+} 
+.weather-cards .row .card-info:first-child div.day{
+    background-color: #2a293298;
+    margin-inline: 0;
+    color: #cac9c9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 8px;
+    padding-top: 10px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.weather-cards .row .card-info:nth-child(2){
+    background-color: #171b60a2;
+    overflow: hidden;
+}
+.weather-cards .row .card-info:nth-child(2) div.day{
+    background-color: #1e23789c;
+    color: #cac9c9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.weather-cards .row .card-info:nth-child(3){
+    background-color: #15141894;
+    overflow: hidden;
+    border-bottom-right-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.weather-cards .row .card-info:nth-child(3) div.day{
+    background-color: #2a29329a;
+    color: #cac9c9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.weather-cards img{
+    width: 50px;
+}
+.weather-cards ul li img{
+    width: 30px;
+}
+@media screen and (max-width:992px) {
+    .weather-cards .row .card-info:first-child,
+    .weather-cards .row .card-info:nth-child(2),
+    .weather-cards .row .card-info:nth-child(3){
+        border-radius: 14px;
+        -webkit-border-radius: 14px;
+        -moz-border-radius: 14px;
+        -ms-border-radius: 14px;
+        -o-border-radius: 14px;
+}
+}
+/* & footer */
+footer{
+    background-color: #171B60;
+}
+footer div.container .search-bar{
+    width: 50%;
+    position: relative;
+}
+footer div.container .search-bar input{
+    background-color: #2a2932;
+    color:white;
+    border-color: transparent;
+   
+}
+@media screen and (max-width:992px) {
+    footer div.container .search-bar input {
+        width: 100%;
+    }
+
+}
+footer div.container .search-bar input::placeholder{
+    color: #e4e4e4;
+    padding-left: 5px;
+}
+footer div.container .search-bar input:focus{
+    box-shadow: none;
+    border-color: transparent;
+}
+footer div.container button{
+    position: absolute;
+    right: 2px;
+}
+footer div.container ul li{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 8px;
+    background-color: #2a2932;
+    padding: 10px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    transition: 0.3s ease-in;
+    -webkit-transition: 0.3s ease-in;
+    -moz-transition: 0.3s ease-in;
+    -ms-transition: 0.3s ease-in;
+    -o-transition: 0.3s ease-in;
+}
+footer div.container ul li:hover{
+    background-color: #151418;
+}
+footer div.container ul li a{
+    color:var(--main-color)
+}
+footer div.container ul li a i{
+    font-size: 20px;
+}
+footer p{
+    color: #e4e4e4;
+}

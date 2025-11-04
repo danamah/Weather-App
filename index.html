@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <!-- ^ Fontawsome library -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- ^ Bootstrap css library -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- ^ myStyle Sheet -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- ^ favicon -->
+    <link rel="icon" href="./images/weather-app.png" />
+  </head>
+  <body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <img class="me-3" src="./images/weather-app.png" alt="" />
+        <a
+          class="navbar-brand d-flex flex-column justify-content-center"
+          href="#"
+        >
+          <h3 class="my-0 text-white">Weather</h3>
+          <p class="fs-6 my-0">Your daily compass to the sky,</p>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Live cameras</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Photos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- landing and searchInput -->
+    <div class="landing">
+      <div class="container pt-5 pb-0">
+        <div
+          class="search-bar d-flex justify-content-center align-items-center"
+        >
+          <input
+            id="searchBar"
+            type="search"
+            class="form-control rounded-pill px-2 ps-3 py-2"
+            placeholder="Find Your Location..."
+          />
+          <button type="button" class="btn btn-primary rounded-pill">
+            Find
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Weather info cards -->
+    <div class="weather-cards py-0">
+      <div class="container">
+        <div class="row mx-auto mx-lg-0 gy-3">
+          <div
+            id="today"
+            class="card-info col-12 col-lg-4 px-0 pt-0 shadow-lg"
+          ></div>
+          <div
+            id="tomorrow"
+            class="card-info col-12 col-lg-4 px-0 pt-0 text-center text-white"
+          ></div>
+          <div
+            id="day-after-tomorrow"
+            class="card-info col-12 col-lg-4 px-0 pt-0 text-center text-white shadow-lg"
+          ></div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer -->
+    <footer class="py-3">
+      <div
+        class="container d-flex flex-column flex-md-row justify-content-between align-items-center"
+      >
+        <div
+          class="search-bar d-flex justify-content-center align-items-center"
+        >
+          <input
+            type="email"
+            class="form-control rounded-pill px-2 ps-3 py-2"
+            placeholder="Enter Your Email"
+          />
+          <button type="button" class="btn btn-primary rounded-pill">
+            Subscribe
+          </button>
+        </div>
+        <ul class="icon list-unstyled d-flex gap-3">
+          <li>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+          </li>
+        </ul>
+      </div>
+      <p class="container pt-4">
+        Copyright 2014 Company name. Designed by Themezy. All rights reserved
+      </p>
+    </footer>
+    <!-- ^ sweetAlert Library -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- ^ Bootstrap js library -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- ^ my js File -->
+    <script src="./js/index.js"></script>
+  </body>
+</html>
